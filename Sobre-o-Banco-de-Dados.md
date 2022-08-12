@@ -1,0 +1,1 @@
+O banco de dados utilizado no projeto foi esquematizado na ferramenta _ MySql Workbench _. O modelo é encontrado [clicando aqui](https://github.com/JfsCrd/ESOF-2021-1/tree/main/Arquivos%20Auxiliares/Banco%20de%20Dados).
